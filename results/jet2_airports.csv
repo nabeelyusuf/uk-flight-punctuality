@@ -1,0 +1,14 @@
+airport,flights,ontime,avg_delay
+Manchester,23298,0.5179,26.9151
+Bristol,7611,0.6115,19.612
+Birmingham,15849,0.6118,21.8398
+Luton,2178,0.6212,20.8535
+Edinburgh,7087,0.6971,17.4538
+Stansted,15053,0.7246,15.2955
+Bournemouth,1822,0.7256,16.0895
+Leeds Bradford,14198,0.7346,15.6076
+Newcastle,8978,0.7585,13.9054
+East Midlands,8680,0.7594,13.3796
+Glasgow,8355,0.7789,13.3799
+Belfast International,4280,0.7874,14.4136
+Liverpool,4854,0.8092,10.8933

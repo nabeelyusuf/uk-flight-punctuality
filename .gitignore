@@ -1,0 +1,5 @@
+raw/
+agg/tidy.csv
+tableau/
+__pycache__/
+.venv/

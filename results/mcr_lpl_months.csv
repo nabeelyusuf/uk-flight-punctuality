@@ -1,0 +1,37 @@
+series,month,flights,ontime
+Manchester,1,12239,0.6221
+Manchester,2,12548,0.7828
+Manchester,3,14404,0.8287
+Manchester,4,15909,0.7738
+Manchester,5,17672,0.6869
+Manchester,6,17950,0.6227
+Manchester,7,19031,0.552
+Manchester,8,19365,0.5963
+Manchester,9,18568,0.5422
+Manchester,10,17715,0.6152
+Manchester,11,13942,0.7021
+Manchester,12,14801,0.5817
+Liverpool,1,2257,0.7071
+Liverpool,2,2397,0.8698
+Liverpool,3,2908,0.8975
+Liverpool,4,3148,0.8637
+Liverpool,5,3766,0.8383
+Liverpool,6,3692,0.7855
+Liverpool,7,3751,0.7683
+Liverpool,8,3823,0.792
+Liverpool,9,3649,0.7764
+Liverpool,10,3656,0.8014
+Liverpool,11,2519,0.8698
+Liverpool,12,2831,0.8347
+All UK airports,1,128008,0.7298
+All UK airports,2,129115,0.8239
+All UK airports,3,146490,0.8356
+All UK airports,4,159563,0.8222
+All UK airports,5,174807,0.7527
+All UK airports,6,175452,0.6977
+All UK airports,7,182183,0.6236
+All UK airports,8,183318,0.6869
+All UK airports,9,175940,0.6343
+All UK airports,10,172173,0.7248
+All UK airports,11,136904,0.8076
+All UK airports,12,145839,0.7442

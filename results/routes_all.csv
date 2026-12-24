@@ -1,0 +1,570 @@
+airport,dest,country,flights,ontime,avg_delay,late60,summer_ontime
+Manchester,Rhodes,Greece,1478,0.3938,34.362,0.1698,0.332
+Manchester,Heraklion,Greece,1233,0.4201,31.5669,0.1257,0.3358
+Manchester,Athens,Greece,1092,0.4377,29.2463,0.1126,0.3082
+Manchester,Corfu,Greece,1281,0.4746,29.2576,0.1351,0.4103
+Gatwick,Rhodes,Greece,2009,0.4803,29.101,0.1264,0.3968
+Manchester,Paphos,Cyprus,1627,0.4954,26.9318,0.1063,0.3833
+Gatwick,Heraklion,Greece,2028,0.5153,23.7638,0.0838,0.4
+Birmingham,Antalya,Turkey,2062,0.5155,25.7454,0.1101,0.4154
+Manchester,Lisbon,Portugal(Excluding Madeira),2400,0.5162,26.1629,0.1121,0.5049
+Bristol,Antalya,Turkey,1198,0.5167,22.419,0.0793,0.4169
+Manchester,Palma De Mallorca,Spain,4134,0.5206,28.1788,0.135,0.4574
+Manchester,Bergamo,Italy,1113,0.5337,27.7925,0.1393,0.2887
+Luton,Tel Aviv,Israel,2030,0.536,23.0734,0.0788,0.4741
+Manchester,Naples,Italy,1059,0.5382,25.8621,0.1228,0.4004
+Gatwick,Nice,France,3340,0.5437,27.5578,0.1398,0.3738
+Manchester,Antalya,Turkey,4127,0.5486,24.9053,0.1061,0.4826
+Manchester,Malta,Malta,1742,0.5631,24.0092,0.1073,0.4762
+Birmingham,Palma De Mallorca,Spain,2680,0.5638,24.6563,0.1131,0.4964
+Manchester,Las Palmas,Spain(Canary Islands),1672,0.573,24.2356,0.1154,0.4875
+Gatwick,Palma De Mallorca,Spain,4375,0.5762,25.9918,0.1168,0.4603
+Manchester,Paris (Charles De Gaulle),France,5373,0.5766,23.1065,0.1005,0.5255
+Luton,Lisbon,Portugal(Excluding Madeira),1750,0.5783,20.6646,0.0834,0.4938
+Manchester,Zurich,Switzerland,1985,0.5783,18.4242,0.0539,0.4347
+Stansted,Athens,Greece,1027,0.5784,23.926,0.111,0.2908
+Gatwick,Antalya,Turkey,3727,0.5801,22.6093,0.08,0.4654
+Stansted,Marseille,France,1407,0.5856,23.3532,0.1023,0.4528
+Manchester,Ibiza,Spain,1668,0.5917,24.3717,0.1313,0.5427
+Stansted,Malta,Malta,1289,0.5927,20.1226,0.076,0.5323
+Gatwick,Lisbon,Portugal(Excluding Madeira),3196,0.5948,23.2359,0.0864,0.4785
+Stansted,Madrid,Spain,2554,0.5991,21.7001,0.1026,0.462
+Bournemouth,Palma De Mallorca,Spain,1053,0.5992,24.3571,0.1206,0.5814
+Manchester,Hurghada,Egypt,1035,0.6,23.0705,0.0966,0.5441
+Stansted,Hamburg,Germany,1018,0.6012,18.8517,0.0521,0.5648
+Edinburgh,Palma De Mallorca,Spain,1453,0.6015,23.565,0.106,0.5472
+Manchester,Dalaman,Turkey,2712,0.6029,20.0081,0.076,0.5826
+Manchester,Arrecife,Spain(Canary Islands),2986,0.6035,22.0546,0.0824,0.5342
+Gatwick,Corfu,Greece,2075,0.6043,22.7513,0.0959,0.5313
+Gatwick,Larnaca,Cyprus,2603,0.6058,20.8744,0.0703,0.4252
+Stansted,Nuremberg,Germany,1061,0.606,22.4053,0.1065,0.5062
+Gatwick,Dalaman,Turkey,2726,0.6086,21.172,0.0737,0.5265
+Manchester,Krakow,Poland,1592,0.6093,24.7343,0.0992,0.49
+Stansted,Bergamo,Italy,2888,0.6118,21.4252,0.1008,0.5038
+Stansted,Venice,Italy,1967,0.6141,20.1637,0.088,0.5061
+Manchester,Alicante,Spain,5210,0.6219,21.7177,0.0923,0.5253
+Heathrow,Delhi,India,5457,0.6221,24.5149,0.1032,0.6128
+Gatwick,Mahon,Spain,1533,0.6223,19.2948,0.0744,0.5635
+Heathrow,Seoul (Incheon),Republic Of Korea,1407,0.6226,17.6397,0.059,0.5984
+Gatwick,Athens,Greece,2976,0.623,18.1512,0.0672,0.4275
+Stansted,Pisa,Italy,1939,0.623,20.6039,0.0959,0.4891
+Stansted,Tirana,Albania,1795,0.6234,20.6457,0.088,0.5265
+Manchester,Amsterdam,Netherlands,7552,0.6245,19.7493,0.0759,0.5699
+Gatwick,Hurghada,Egypt,1500,0.6253,19.6633,0.0553,0.4961
+Luton,Antalya,Turkey,1249,0.6277,18.5284,0.0785,0.5582
+Manchester,Geneva,Switzerland,2176,0.6291,22.1728,0.1002,0.5508
+Gatwick,Las Palmas,Spain(Canary Islands),1773,0.6306,18.3277,0.0711,0.497
+Manchester,Milan (Malpensa),Italy,1629,0.6311,21.1633,0.0915,0.4439
+Gatwick,Paphos,Cyprus,2131,0.6316,18.2107,0.0671,0.4862
+Stansted,Bologna,Italy,1122,0.6319,19.0677,0.0829,0.4944
+Manchester,Venice,Italy,1218,0.6322,20.2742,0.0837,0.5033
+Manchester,Istanbul (Sabiha Gokcen),Turkey,1402,0.6334,18.9244,0.0571,0.6245
+Gatwick,Turin,Italy,1116,0.6335,22.5493,0.1066,0.3744
+Birmingham,Las Palmas,Spain(Canary Islands),1132,0.6343,21.4302,0.0936,0.5725
+Luton,Inverness,United Kingdom,1064,0.6344,20.0179,0.0761,0.494
+Manchester,Brussels,Belgium,1241,0.635,17.1249,0.0467,0.5878
+Gatwick,Catania (Fontanarossa),Italy,1495,0.6368,18.4903,0.0696,0.5145
+Stansted,Barcelona,Spain,2984,0.6371,19.4926,0.0784,0.5252
+Heathrow,Lisbon,Portugal(Excluding Madeira),7540,0.6375,17.7127,0.0635,0.6078
+Manchester,Fuerteventura,Spain(Canary Islands),1629,0.639,18.3978,0.0786,0.5111
+Stansted,Antalya,Turkey,2316,0.6395,18.7474,0.0622,0.5832
+Belfast International,Palma De Mallorca,Spain,1371,0.6404,24.7513,0.1131,0.6165
+Bristol,Amsterdam,Netherlands,4464,0.6407,20.4532,0.0948,0.5223
+Newcastle,Palma De Mallorca,Spain,1638,0.6447,21.5024,0.0965,0.6154
+Bristol,Palma De Mallorca,Spain,2969,0.647,19.5941,0.0818,0.6104
+Stansted,Naples,Italy,1159,0.6471,19.1536,0.0992,0.47
+Stansted,Turin,Italy,1284,0.6472,16.8201,0.0561,0.6016
+Manchester,Dubai,United Arab Emirates,2190,0.6489,17.3338,0.0516,0.6052
+Gatwick,Split,Croatia,1197,0.65,20.0234,0.071,0.5754
+Manchester,Barcelona,Spain,3417,0.6517,20.4972,0.0887,0.6
+Gatwick,New York (Jf Kennedy),Usa,1164,0.6521,27.6168,0.122,0.618
+Gatwick,Ibiza,Spain,1923,0.6552,19.8913,0.0764,0.5983
+Manchester,Marrakesh,Morocco,1711,0.6558,18.0982,0.0731,0.5894
+Manchester,Agadir (Al Massira),Morocco,1293,0.6558,22.8948,0.0944,0.6039
+Heathrow,Phoenix,Usa,1137,0.657,25.2709,0.0976,0.6549
+Stansted,Karlsruhe/Baden Baden,Germany,1041,0.6571,15.7983,0.0528,0.6427
+Stansted,Vienna,Austria,2066,0.6573,20.393,0.1007,0.5833
+Stansted,Palma De Mallorca,Spain,2866,0.6574,19.3221,0.0858,0.5927
+Glasgow,Palma De Mallorca,Spain,1199,0.658,22.0042,0.0984,0.6495
+Leeds Bradford,Palma De Mallorca,Spain,2097,0.6581,20.2604,0.0839,0.6236
+Gatwick,Paris (Charles De Gaulle),France,2899,0.6582,17.744,0.0714,0.5067
+Gatwick,Geneva,Switzerland,4838,0.6587,19.8444,0.085,0.5134
+Stansted,Lisbon,Portugal(Excluding Madeira),2329,0.6599,18.4083,0.0829,0.6052
+Stansted,Krakow,Poland,2041,0.66,18.4003,0.072,0.5742
+Heathrow,Austin (Bergstrom),Usa,1051,0.6603,20.2807,0.0752,0.6861
+Stansted,Sofia,Bulgaria,1798,0.6607,15.9961,0.0562,0.5458
+Stansted,Milan (Malpensa),Italy,2117,0.6613,18.7714,0.0841,0.5416
+Birmingham,Barcelona,Spain,1724,0.6636,18.4919,0.0829,0.5779
+Manchester,Berlin Brandenburg,Germany,1784,0.6648,17.5813,0.0583,0.5556
+Gatwick,Sharm El Sheikh (Ophira),Egypt,1632,0.6661,16.72,0.0521,0.4524
+Birmingham,Bucharest (Otopeni),Romania,1035,0.6667,20.0551,0.0976,0.4809
+Manchester,Munich,Germany,2331,0.6688,17.3496,0.0601,0.5413
+Stansted,Hahn,Germany,1226,0.6697,17.814,0.0808,0.5766
+Gatwick,Arrecife,Spain(Canary Islands),2790,0.671,17.752,0.0581,0.5824
+Stansted,Paphos,Cyprus,1089,0.6731,15.7961,0.0634,0.5024
+Edinburgh,Malaga,Spain,1062,0.6733,19.21,0.0687,0.5984
+Gatwick,Rome (Fiumicino),Italy,4905,0.6736,17.1372,0.0695,0.522
+Glasgow,Antalya,Turkey,1030,0.6748,16.8136,0.0505,0.5938
+Glasgow,Paris (Charles De Gaulle),France,1394,0.6758,15.9656,0.0581,0.6483
+Luton,Dublin,Irish Republic,2427,0.6761,19.1887,0.0812,0.5624
+Edinburgh,Paris (Charles De Gaulle),France,3634,0.6764,16.9546,0.0691,0.6178
+Birmingham,Tenerife (Surreina Sofia),Spain(Canary Islands),2428,0.6767,19.5367,0.0721,0.5726
+Manchester,Pisa,Italy,1007,0.6773,17.1807,0.0606,0.6038
+Stansted,Malaga,Spain,2616,0.6774,15.9954,0.0596,0.6192
+Stansted,Dalaman,Turkey,1209,0.6774,16.756,0.0463,0.6361
+Birmingham,Dalaman,Turkey,1513,0.6781,16.2353,0.0621,0.6585
+Newcastle,Amsterdam,Netherlands,3855,0.6799,17.723,0.0633,0.5969
+Luton,Palma De Mallorca,Spain,2662,0.6799,18.1837,0.086,0.6377
+Bristol,Las Palmas,Spain(Canary Islands),1078,0.68,15.2495,0.0584,0.6178
+Gatwick,Dubrovnik,Croatia,1641,0.6801,17.7209,0.0573,0.5766
+Gatwick,Malta,Malta,3098,0.6811,18.989,0.0746,0.5459
+Edinburgh,Barcelona,Spain,1531,0.6813,17.5225,0.0771,0.5953
+Luton,Malaga,Spain,2284,0.6813,16.3717,0.0617,0.6072
+Luton,Geneva,Switzerland,2155,0.6821,17.3838,0.0701,0.4797
+Gatwick,Cancun,Mexico,1184,0.6824,24.1368,0.0752,0.6591
+Manchester,Malaga,Spain,3458,0.6839,17.681,0.0668,0.6225
+Heathrow,Palma De Mallorca,Spain,1101,0.6839,20.5658,0.079,0.6252
+Leeds Bradford,Amsterdam,Netherlands,2160,0.6856,17.6481,0.0727,0.5393
+Stansted,Toulouse (Blagnac),France,1047,0.6858,19.0267,0.0936,0.5805
+Jersey,Guernsey,United Kingdom,1935,0.6863,23.0475,0.1173,0.6148
+Newcastle,Antalya,Turkey,1081,0.6864,16.7558,0.0712,0.6404
+Stansted,Wroclaw,Poland,1332,0.6869,16.8746,0.0691,0.6341
+Manchester,Faro,Portugal(Excluding Madeira),2722,0.6874,17.4993,0.0632,0.6269
+Newcastle,Paris (Charles De Gaulle),France,2075,0.6877,17.1345,0.0602,0.6468
+Manchester,Tenerife (Surreina Sofia),Spain(Canary Islands),4886,0.6879,18.1302,0.0661,0.6607
+London City,Zurich,Switzerland,3967,0.6879,14.8109,0.0484,0.5611
+Gatwick,Marseille,France,1039,0.6901,18.4947,0.0799,0.5523
+Edinburgh,Arrecife,Spain(Canary Islands),1310,0.6916,15.7908,0.045,0.6024
+Gatwick,Oporto (Portugal),Portugal(Excluding Madeira),3043,0.6918,17.8196,0.0674,0.5828
+Gatwick,Alicante,Spain,5302,0.6922,16.9464,0.0756,0.5676
+London City,Florence,Italy,1388,0.6924,16.3595,0.0555,0.6047
+Edinburgh,Krakow,Poland,1034,0.6934,17.9159,0.0822,0.6619
+Gatwick,Verona Villafranca,Italy,1628,0.6953,16.1609,0.0627,0.5736
+Gatwick,Bordeaux,France,2072,0.6955,17.2244,0.0738,0.5602
+Stansted,Cologne Bonn,Germany,2013,0.6955,16.6289,0.077,0.612
+Gatwick,Zurich,Switzerland,1995,0.6957,15.0461,0.0607,0.5365
+Newcastle,Arrecife,Spain(Canary Islands),1106,0.6962,16.8978,0.0687,0.596
+Gatwick,Enfidha - Hammamet Intl,Tunisia,1193,0.6974,16.6832,0.0654,0.5398
+Gatwick,Tenerife (Surreina Sofia),Spain(Canary Islands),3964,0.6975,16.579,0.0545,0.5662
+Edinburgh,Dublin,Irish Republic,7483,0.6977,16.1493,0.0612,0.6181
+Heathrow,Naples,Italy,1383,0.6978,15.9696,0.0456,0.6416
+Manchester,Prague,Czech Republic,1924,0.6985,19.5525,0.0904,0.6168
+Stansted,Alicante,Spain,2940,0.6993,16.5544,0.0656,0.6442
+Edinburgh,Berlin Brandenburg,Germany,1214,0.6993,14.9827,0.0601,0.5652
+Manchester,Budapest,Hungary,1275,0.6996,17.6988,0.098,0.5857
+Manchester,Frankfurt Main,Germany,2787,0.6997,13.6398,0.0341,0.6208
+Stansted,Oporto (Portugal),Portugal(Excluding Madeira),2129,0.7003,15.8675,0.0634,0.6527
+Gatwick,Orlando,Usa,1672,0.701,22.0407,0.0891,0.6481
+Gatwick,Salonika,Greece,1174,0.7027,17.9983,0.0511,0.6273
+Birmingham,Amsterdam,Netherlands,4612,0.7029,16.5954,0.0644,0.6285
+Birmingham,Fuerteventura,Spain(Canary Islands),1143,0.7034,14.9379,0.0604,0.5856
+Edinburgh,Madrid,Spain,1373,0.705,15.2564,0.067,0.6604
+Luton,Paris (Charles De Gaulle),France,2395,0.7052,14.4263,0.0463,0.621
+Stansted,Dublin,Irish Republic,5930,0.7052,15.6927,0.0686,0.6195
+Gatwick,Naples,Italy,2027,0.7055,18.1608,0.076,0.5205
+Edinburgh,Geneva,Switzerland,1532,0.7063,17.4517,0.0973,0.5606
+Glasgow,Amsterdam,Netherlands,3172,0.7068,15.6154,0.0577,0.62
+Birmingham,Dublin,Irish Republic,7403,0.7073,15.7416,0.0661,0.633
+Gatwick,Milan (Malpensa),Italy,4670,0.7075,18.3713,0.0827,0.539
+Manchester,Istanbul,Turkey,3003,0.7076,14.2371,0.0443,0.6498
+Birmingham,Arrecife,Spain(Canary Islands),1462,0.7079,16.8016,0.0643,0.6332
+Stansted,Prague,Czech Republic,1797,0.7084,15.9221,0.0673,0.6645
+Luton,Arrecife,Spain(Canary Islands),1019,0.7085,15.0363,0.0491,0.6109
+Luton,Barcelona,Spain,1830,0.7087,16.7716,0.0842,0.6083
+Gatwick,Dublin,Irish Republic,5796,0.7093,15.2855,0.0652,0.5065
+Edinburgh,Tenerife (Surreina Sofia),Spain(Canary Islands),2044,0.7094,14.8239,0.0553,0.5984
+Birmingham,Munich,Germany,1172,0.7099,13.0128,0.0384,0.5944
+Gatwick,Malaga,Spain,7634,0.71,16.7843,0.0652,0.6076
+Newcastle,Tenerife (Surreina Sofia),Spain(Canary Islands),1638,0.71,17.5891,0.0672,0.6654
+Stansted,Marrakesh,Morocco,1583,0.71,16.1794,0.0625,0.6212
+Heathrow,Houston,Usa,2687,0.7101,18.8359,0.0644,0.725
+Gatwick,Milan (Linate),Italy,1033,0.7106,14.9981,0.0552,0.5435
+Bristol,Arrecife,Spain(Canary Islands),1661,0.711,15.3245,0.0584,0.6357
+Gatwick,Prague,Czech Republic,1487,0.7115,16.6685,0.0807,0.5352
+Heathrow,Dallas/Fort Worth,Usa,3378,0.7117,22.0228,0.0924,0.7053
+Luton,Bucharest (Otopeni),Romania,2738,0.7129,16.614,0.0723,0.5698
+Birmingham,Malaga,Spain,2207,0.7132,16.6076,0.0607,0.6163
+Manchester,Dublin,Irish Republic,9289,0.714,17.3352,0.0713,0.6503
+Heathrow,Cairo,Egypt,3508,0.7141,14.6405,0.0442,0.6683
+Gatwick,Faro,Portugal(Excluding Madeira),5087,0.7142,15.331,0.0545,0.5968
+London City,Ibiza,Spain,1108,0.7157,15.8132,0.0632,0.6364
+Bristol,Paris (Charles De Gaulle),France,1895,0.7161,15.2079,0.0623,0.6609
+Manchester,Madrid,Spain,1692,0.7163,15.4835,0.0532,0.657
+Stansted,Istanbul (Sabiha Gokcen),Turkey,5305,0.7171,14.0528,0.0479,0.6622
+Manchester,Guernsey,United Kingdom,1211,0.7176,20.2213,0.0908,0.709
+Birmingham,Alicante,Spain,2580,0.7182,17.3473,0.0748,0.6283
+Edinburgh,Amsterdam,Netherlands,4803,0.7183,14.7558,0.056,0.6376
+Heathrow,Brussels,Belgium,4991,0.7185,13.456,0.0421,0.6178
+Edinburgh,Alicante,Spain,1410,0.7191,15.7894,0.0645,0.5903
+Gatwick,Lyon,France,2011,0.7195,16.2815,0.0776,0.4883
+Gatwick,Pisa,Italy,1374,0.7205,16.4498,0.0684,0.5627
+Leeds Bradford,Malaga,Spain,1834,0.7219,16.1178,0.0594,0.6506
+Manchester,Copenhagen,Denmark,2997,0.7221,15.7351,0.0624,0.6937
+Stansted,Girona,Spain,1112,0.7221,18.5594,0.089,0.6507
+Stansted,Katowice,Poland,1175,0.7234,14.2732,0.0477,0.5629
+East Midlands,Palma De Mallorca,Spain,1821,0.7238,16.5969,0.0736,0.7324
+Luton,Alicante,Spain,2303,0.7238,15.3752,0.0625,0.6492
+Stansted,Nantes,France,1118,0.7245,15.3488,0.0707,0.6685
+Southampton,Amsterdam,Netherlands,1616,0.7246,14.0124,0.0476,0.7486
+Leeds Bradford,Alicante,Spain,2450,0.7257,16.0894,0.0661,0.6744
+Stansted,Amsterdam,Netherlands,1029,0.7259,15.4082,0.0573,0.5815
+Birmingham,Krakow,Poland,1067,0.7263,18.448,0.059,0.7326
+Heathrow,Calgary,Canada,1426,0.7272,15.7504,0.0638,0.7308
+Heathrow,Chicago (O'Hare),Usa,5576,0.7272,21.3883,0.0936,0.7007
+Southampton,Guernsey,United Kingdom,1987,0.7272,20.39,0.1152,0.6795
+Isle of Man,Gatwick,United Kingdom,1340,0.7276,15.5828,0.0709,0.6814
+Gatwick,Vienna,Austria,1227,0.7278,17.0293,0.0831,0.5741
+Southampton,Edinburgh,United Kingdom,2304,0.7279,15.1875,0.0716,0.6597
+Luton,Faro,Portugal(Excluding Madeira),2253,0.7279,13.7554,0.0502,0.6494
+Gatwick,Riga,Latvia,1291,0.7281,12.5507,0.0287,0.5945
+Heathrow,Nairobi,Kenya,1480,0.7284,20.45,0.0858,0.7562
+Heathrow,Mumbai,India,5101,0.7291,17.2245,0.0665,0.7216
+Stansted,Ibiza,Spain,1375,0.7295,14.3171,0.0509,0.6767
+Luton,Bacau,Romania,1090,0.7303,19.2046,0.1037,0.7068
+Gatwick,Budapest,Hungary,1815,0.7306,18.9537,0.1019,0.5822
+Gatwick,Amsterdam,Netherlands,3632,0.731,14.4895,0.0592,0.6102
+Heathrow,Nice,France,5240,0.7319,14.0655,0.0469,0.5997
+Glasgow,Malaga,Spain,1543,0.7323,13.7829,0.0415,0.7138
+Edinburgh,Luton,United Kingdom,2082,0.7334,13.3276,0.0572,0.6049
+Stansted,Las Palmas,Spain(Canary Islands),1402,0.734,12.6569,0.0364,0.628
+Stansted,Valencia,Spain,1444,0.7341,13.3511,0.0416,0.6762
+Stansted,Edinburgh,United Kingdom,4356,0.7346,15.2114,0.0615,0.6471
+Bristol,Barcelona,Spain,1740,0.7351,16.2075,0.0724,0.6681
+Edinburgh,Frankfurt Main,Germany,1841,0.7355,12.4606,0.0288,0.6191
+Gatwick,Krakow,Poland,1704,0.7359,15.0704,0.0646,0.6786
+Heathrow,Charlotte,Usa,2096,0.7366,24.8965,0.0849,0.6881
+Gatwick,Fuerteventura,Spain(Canary Islands),1456,0.737,14.4471,0.0495,0.5774
+London City,Luxembourg,Luxembourg,2951,0.737,13.2877,0.0424,0.649
+Edinburgh,Belfast City (George Best),United Kingdom,2154,0.7372,17.5808,0.0882,0.6076
+Jersey,Southampton,United Kingdom,1960,0.7372,19.0745,0.1082,0.7085
+Heathrow,Hong Kong (Chek Lap Kok),Hong Kong,4309,0.7373,16.0097,0.0487,0.6417
+Belfast City,Birmingham,United Kingdom,3480,0.7374,15.6417,0.0819,0.6125
+Stansted,Budapest,Hungary,2744,0.7376,14.1283,0.0594,0.6574
+Gatwick,Barcelona,Spain,7872,0.7378,14.3608,0.056,0.6212
+Heathrow,Washington (Dulles),Usa,3882,0.7388,17.6692,0.0688,0.6849
+Heathrow,Valencia,Spain,1000,0.739,14.937,0.037,0.6864
+Belfast International,Arrecife,Spain(Canary Islands),1023,0.739,14.4086,0.0538,0.7565
+Belfast City,Edinburgh,United Kingdom,2155,0.7392,16.9466,0.0863,0.6201
+Gatwick,Isle Of Man,United Kingdom,1340,0.7396,14.4963,0.0575,0.6721
+Gatwick,Dubai,United Arab Emirates,2189,0.7396,11.6738,0.026,0.6339
+Heathrow,Shannon,Irish Republic,2058,0.74,13.0651,0.0462,0.7326
+Southampton,Jersey,United Kingdom,1955,0.7402,19.1151,0.1074,0.7189
+Newcastle,Bristol,United Kingdom,1156,0.7405,13.2837,0.0588,0.6414
+Birmingham,Paris (Charles De Gaulle),France,3129,0.7405,12.8335,0.047,0.7227
+Heathrow,Toronto,Canada,4286,0.7408,16.3731,0.0672,0.7304
+Gatwick,Guernsey,United Kingdom,4235,0.7414,16.945,0.0758,0.6515
+Gatwick,Nantes,France,1135,0.7419,13.6687,0.0652,0.604
+Stansted,Berlin Brandenburg,Germany,2402,0.7423,13.9854,0.0583,0.6863
+Heathrow,Sydney,Australia,1446,0.7427,21.4454,0.0692,0.762
+Heathrow,Zurich,Switzerland,8606,0.7429,11.9637,0.0292,0.6179
+Stansted,Goteborg (Landvetter),Sweden,1335,0.7431,13.3356,0.0442,0.6947
+Heathrow,Tel Aviv,Israel,1367,0.7432,11.3541,0.0183,0.6418
+Liverpool,Palma De Mallorca,Spain,1767,0.7436,15.1358,0.0668,0.6923
+Birmingham,Belfast City (George Best),United Kingdom,3481,0.7446,15.534,0.0799,0.6192
+Stansted,Arrecife,Spain(Canary Islands),1767,0.7448,13.9626,0.0572,0.6989
+Gatwick,Bale Mulhouse,Switzerland,1293,0.7448,12.802,0.0456,0.5913
+Heathrow,Warsaw (Chopin),Poland,4180,0.745,12.0306,0.0335,0.7023
+Heathrow,Atlanta,Usa,3589,0.7462,15.1886,0.0646,0.7316
+Bristol,Geneva,Switzerland,1521,0.7469,15.0907,0.0519,0.6197
+Stansted,Faro,Portugal(Excluding Madeira),2430,0.7469,13.4835,0.0506,0.7075
+Stansted,Eindhoven,Netherlands,2124,0.7472,12.7302,0.0541,0.6393
+Bristol,Dublin,Irish Republic,4061,0.7474,15.3189,0.0689,0.6646
+Edinburgh,Stansted,United Kingdom,4350,0.748,14.5455,0.0623,0.6555
+Luton,Edinburgh,United Kingdom,2080,0.7481,13.6668,0.0591,0.6486
+Birmingham,Istanbul,Turkey,1592,0.7481,11.7776,0.0352,0.6225
+Heathrow,Vancouver,Canada,1745,0.7484,16.0097,0.0602,0.7518
+Edinburgh,Copenhagen,Denmark,1740,0.7489,14.8305,0.0615,0.7082
+Luton,Warsaw (Chopin),Poland,2123,0.7489,14.8389,0.0655,0.696
+Birmingham,Edinburgh,United Kingdom,2113,0.7492,15.0767,0.0762,0.6703
+Manchester,Isle Of Man,United Kingdom,1892,0.7495,15.5037,0.0566,0.7734
+Belfast International,Malaga,Spain,1618,0.7497,15.6168,0.055,0.7323
+Manchester,Heathrow,United Kingdom,5099,0.7498,12.7005,0.0463,0.7077
+Edinburgh,Gatwick,United Kingdom,2887,0.7499,12.7548,0.0495,0.614
+Luton,Sofia,Bulgaria,1160,0.75,12.9043,0.0509,0.648
+Gatwick,Edinburgh,United Kingdom,2891,0.751,13.1359,0.056,0.6114
+Edinburgh,Southampton,United Kingdom,2309,0.7514,14.1975,0.0667,0.6802
+Manchester,Vienna,Austria,1022,0.7515,15.1517,0.0587,0.7748
+Stansted,Bucharest (Otopeni),Romania,2533,0.7521,14.1473,0.0628,0.6176
+Newcastle,Dublin,Irish Republic,1996,0.7525,13.743,0.0541,0.6911
+Belfast City,Amsterdam,Netherlands,1419,0.7526,12.993,0.0423,0.6547
+Heathrow,Milan (Malpensa),Italy,2176,0.7528,13.8157,0.046,0.5811
+Luton,Budapest,Hungary,2160,0.7528,15.2824,0.0796,0.7082
+Edinburgh,Birmingham,United Kingdom,2110,0.755,15.0896,0.0787,0.6822
+Heathrow,Athens,Greece,6035,0.7551,11.6906,0.0303,0.6651
+Luton,Amsterdam,Netherlands,3275,0.7566,13.4256,0.051,0.6816
+Stansted,Cork,Irish Republic,2007,0.7569,14.0204,0.0538,0.7143
+Bristol,Newcastle,United Kingdom,1161,0.7571,12.3325,0.05,0.6591
+Newcastle,Alicante,Spain,1871,0.7579,13.3859,0.0508,0.716
+Heathrow,Bucharest (Otopeni),Romania,1487,0.7579,12.1184,0.0437,0.6913
+Heathrow,Manchester,United Kingdom,5096,0.758,12.3405,0.0424,0.6899
+Bristol,Malaga,Spain,2584,0.7585,13.601,0.0468,0.7265
+Stansted,Riga,Latvia,1422,0.7588,12.571,0.052,0.6877
+Aberdeen,Dublin,Irish Republic,1594,0.7591,14.1637,0.0577,0.7413
+Manchester,Belfast International,United Kingdom,3778,0.7594,15.7006,0.072,0.7535
+Luton,Krakow,Poland,1652,0.7597,15.5218,0.0599,0.7431
+Heathrow,Philadelphia International,Usa,1859,0.7606,17.3583,0.0775,0.7171
+Heathrow,Las Vegas,Usa,1599,0.7611,12.823,0.0432,0.7534
+Heathrow,Barcelona,Spain,6921,0.7612,12.8409,0.0461,0.6791
+Stansted,Rome (Ciampino),Italy,3283,0.7612,12.279,0.0472,0.6657
+Gatwick,Seville,Spain,3078,0.7612,12.9405,0.0442,0.6764
+Stansted,Poznan,Poland,1192,0.7617,12.9346,0.0529,0.6789
+Leeds Bradford,Faro,Portugal(Excluding Madeira),1265,0.7621,14.6142,0.0577,0.7338
+Heathrow,Paris (Charles De Gaulle),France,9251,0.7623,12.5135,0.047,0.692
+Heathrow,Dublin,Irish Republic,11851,0.7623,11.3984,0.0333,0.7116
+Gatwick,Newquay,United Kingdom,1095,0.7626,18.2776,0.0922,0.7122
+Isle of Man,Manchester,United Kingdom,1883,0.7626,15.5751,0.0563,0.7735
+East Midlands,Arrecife,Spain(Canary Islands),1353,0.7635,12.7975,0.0517,0.6755
+Birmingham,Frankfurt Main,Germany,2458,0.7636,11.4402,0.0301,0.6928
+Manchester,Aberdeen,United Kingdom,1919,0.7645,15.2121,0.0594,0.7726
+London City,Rome (Fiumicino),Italy,1207,0.7647,11.2502,0.0265,0.683
+Birmingham,Faro,Portugal(Excluding Madeira),1754,0.7657,11.9065,0.0388,0.7231
+Cardiff,Amsterdam,Netherlands,1402,0.766,11.9344,0.035,0.6421
+Stansted,Bremen,Germany,1101,0.7666,13.3124,0.0581,0.6969
+Manchester,Charleroi,Belgium,1905,0.7675,15.0,0.0677,0.7143
+Gatwick,Istanbul,Turkey,3598,0.7676,12.1123,0.0367,0.6638
+Bristol,Krakow,Poland,1180,0.7678,13.2881,0.0475,0.7515
+Manchester,Helsinki,Finland,1204,0.7683,10.2575,0.0191,0.7408
+Belfast International,Manchester,United Kingdom,3775,0.7687,15.1094,0.0707,0.7533
+Heathrow,Dubai,United Arab Emirates,6877,0.7695,12.0753,0.0332,0.6868
+Manchester,Orlando,Usa,1350,0.7696,15.9363,0.0852,0.8038
+Southampton,Dublin,Irish Republic,1668,0.7698,12.7626,0.051,0.7517
+Heathrow,Geneva,Switzerland,8788,0.7699,11.0365,0.0344,0.6809
+Heathrow,Hamburg,Germany,4612,0.7702,11.1607,0.0332,0.685
+Gatwick,Florence,Italy,1573,0.7705,11.3452,0.0413,0.6089
+Heathrow,Jeddah,Saudi Arabia,2075,0.7706,22.8472,0.0598,0.7691
+Glasgow,Tenerife (Surreina Sofia),Spain(Canary Islands),1549,0.7708,15.3144,0.0413,0.744
+Heathrow,City Of Derry (Eglinton),United Kingdom,2045,0.7711,11.8333,0.0406,0.7679
+Heathrow,Cologne Bonn,Germany,2910,0.7715,11.9069,0.0402,0.7541
+Manchester,Belfast City (George Best),United Kingdom,2841,0.7716,14.8286,0.0634,0.7244
+Leeds Bradford,Dublin,Irish Republic,3536,0.7718,13.4757,0.0551,0.7229
+Luton,Tenerife (Surreina Sofia),Spain(Canary Islands),1495,0.7719,11.1766,0.0368,0.7229
+Heathrow,San Diego,Usa,1066,0.772,15.0347,0.06,0.7805
+Gatwick,Funchal,Portugal(Madeira),1953,0.7721,14.5054,0.0553,0.6801
+Heathrow,Singapore,Singapore,3617,0.7722,11.9837,0.0307,0.751
+Gatwick,Berlin Brandenburg,Germany,1880,0.7729,11.8878,0.042,0.7123
+Heathrow,Bangalore (Bengaluru),India,2058,0.7731,14.6249,0.0491,0.78
+Luton,Tirana,Albania,2371,0.7735,16.8777,0.0784,0.7133
+Gatwick,Valencia,Spain,1852,0.7738,12.554,0.0475,0.6614
+Heathrow,Marseille,France,2150,0.774,11.9986,0.0395,0.6977
+Bristol,Edinburgh,United Kingdom,2875,0.7743,12.9057,0.0584,0.6876
+Glasgow,Benbecula,United Kingdom,1003,0.7747,14.5364,0.0808,0.8247
+Gatwick,Innsbruck,Austria,1369,0.775,13.008,0.0548,0.6694
+Gatwick,Salzburg,Austria,1005,0.7751,12.5721,0.0517,0.7186
+Heathrow,Montreal (Dorval),Canada,1695,0.7752,15.1882,0.0643,0.7856
+Heathrow,Helsinki,Finland,3832,0.7753,10.7855,0.0287,0.7625
+Manchester,Oslo (Gardermoen),Norway,1558,0.776,12.0629,0.0334,0.8246
+Teesside,Amsterdam,Netherlands,1835,0.776,13.3951,0.0561,0.6734
+Aberdeen,Amsterdam,Netherlands,3332,0.777,12.2023,0.0411,0.734
+Gatwick,Inverness,United Kingdom,1701,0.7772,10.8895,0.04,0.6467
+Glasgow,Frankfurt Main,Germany,1178,0.7776,10.472,0.0229,0.7192
+Stansted,Fuerteventura,Spain(Canary Islands),1156,0.7777,11.6246,0.0346,0.7154
+Heathrow,Miami International,Usa,3786,0.7779,15.6099,0.0552,0.7872
+Gatwick,Glasgow,United Kingdom,3311,0.778,11.7753,0.048,0.667
+Heathrow,Amsterdam,Netherlands,11219,0.779,11.8962,0.0431,0.7308
+Belfast City,Manchester,United Kingdom,2837,0.7793,13.8907,0.0589,0.7328
+Heathrow,Beirut,Lebanon,1106,0.7794,11.4774,0.0244,0.7457
+Manchester,Doha Hamad,Qatar,2370,0.7797,12.216,0.0325,0.7419
+Heathrow,Rome (Fiumicino),Italy,5465,0.7799,11.8474,0.0375,0.7246
+Heathrow,New York (Newark),Usa,6408,0.78,17.4624,0.0719,0.768
+Bristol,Glasgow,United Kingdom,2029,0.7802,11.2992,0.0379,0.6994
+Belfast International,Bristol,United Kingdom,1713,0.7805,11.4227,0.052,0.7403
+Heathrow,Seattle (Tacoma),Usa,2530,0.7806,12.115,0.0375,0.787
+Manchester,Dusseldorf,Germany,1414,0.7808,10.0856,0.0262,0.6939
+Heathrow,Stuttgart,Germany,3253,0.7808,12.5011,0.0455,0.7121
+Heathrow,Venice,Italy,3337,0.7812,11.5951,0.0393,0.7021
+Edinburgh,Bristol,United Kingdom,2874,0.7815,12.7251,0.0581,0.6944
+Bristol,Alicante,Spain,3027,0.782,13.0902,0.0535,0.7167
+Glasgow,Dublin,Irish Republic,5614,0.782,12.4261,0.0451,0.7362
+Heathrow,Milan (Linate),Italy,4466,0.7821,11.6355,0.0423,0.6985
+Gatwick,Oslo (Gardermoen),Norway,2470,0.7822,10.1559,0.03,0.628
+Bristol,Belfast International,United Kingdom,1711,0.7826,11.3846,0.0526,0.7338
+Gatwick,Keflavik,Iceland,1244,0.783,11.041,0.0354,0.675
+Stansted,Izmir (Adnan Menderes),Turkey,1542,0.7834,11.0169,0.0285,0.71
+Heathrow,Edinburgh,United Kingdom,7725,0.7834,10.7047,0.0335,0.708
+Glasgow,Bristol,United Kingdom,2028,0.7835,11.0449,0.0375,0.7121
+Luton,Larnaca,Cyprus,1027,0.7838,10.4995,0.0253,0.686
+Gatwick,Marrakesh,Morocco,3605,0.7842,11.757,0.0411,0.7011
+Manchester,New York (Jf Kennedy),Usa,1256,0.7842,15.9833,0.0717,0.7588
+Heathrow,Munich,Germany,9566,0.7843,10.7162,0.0329,0.7349
+Heathrow,Mexico City,Mexico,1359,0.7851,16.4731,0.0522,0.7474
+London City,Amsterdam,Netherlands,7597,0.7857,11.8544,0.0424,0.7226
+Luton,Suceava,Romania,1293,0.7858,18.28,0.0905,0.7876
+Glasgow,Gatwick,United Kingdom,3312,0.7865,11.5417,0.0492,0.676
+Heathrow,Doha Hamad,Qatar,7018,0.7868,12.1515,0.0331,0.7118
+Belfast City,Leeds Bradford,United Kingdom,2227,0.7872,13.9533,0.0678,0.6955
+Heathrow,Istanbul,Turkey,6497,0.7879,10.6642,0.0311,0.7145
+Jersey,Heathrow,United Kingdom,2161,0.7881,11.5465,0.0416,0.7159
+Edinburgh,Istanbul,Turkey,1187,0.7885,9.679,0.0168,0.7343
+Stansted,Tenerife (Surreina Sofia),Spain(Canary Islands),2876,0.7886,11.4152,0.0327,0.7202
+Gatwick,Belfast International,United Kingdom,2796,0.7893,11.8523,0.0529,0.6842
+Belfast International,Alicante,Spain,1758,0.7895,13.8043,0.0609,0.7338
+Liverpool,Arrecife,Spain(Canary Islands),1160,0.7905,10.7328,0.0302,0.7615
+Gatwick,Venice,Italy,1442,0.7906,11.6845,0.0437,0.6743
+Birmingham,Dusseldorf,Germany,1180,0.7907,10.3169,0.0347,0.7037
+London City,Berlin Brandenburg,Germany,2184,0.7912,10.886,0.0362,0.7629
+Luton,Prague,Czech Republic,1811,0.7918,14.2468,0.0591,0.7779
+Glasgow,Belfast City (George Best),United Kingdom,1249,0.7926,13.5677,0.0633,0.7078
+Edinburgh,Heathrow,United Kingdom,7723,0.7927,10.4115,0.0333,0.7076
+Belfast International,Luton,United Kingdom,2288,0.7933,11.7854,0.0503,0.7284
+Heathrow,Los Angeles International,Usa,6042,0.7933,15.1063,0.0447,0.7866
+Heathrow,Madrid,Spain,9442,0.7936,10.316,0.0285,0.7527
+Heathrow,Orlando,Usa,1313,0.7944,13.5819,0.0693,0.79
+Bristol,Tenerife (Surreina Sofia),Spain(Canary Islands),2317,0.7946,11.1075,0.0328,0.751
+Glasgow,Luton,United Kingdom,1952,0.7946,12.1414,0.0533,0.6973
+Glasgow,Alicante,Spain,1569,0.7948,11.9299,0.0402,0.766
+Luton,Kaunas,Lithuania,1438,0.7949,11.1071,0.0424,0.786
+Heathrow,Denver International,Usa,1842,0.7953,11.968,0.0489,0.7442
+Belfast International,Gatwick,United Kingdom,2795,0.7953,11.7979,0.0572,0.6934
+Manchester,Cork,Irish Republic,1388,0.7954,13.054,0.0598,0.7159
+Heathrow,Frankfurt Main,Germany,11022,0.7955,10.0296,0.0265,0.7001
+Belfast International,Edinburgh,United Kingdom,3808,0.7957,12.437,0.0559,0.775
+Edinburgh,Belfast International,United Kingdom,3806,0.7964,12.4262,0.0549,0.775
+Gatwick,Agadir (Al Massira),Morocco,1251,0.797,15.4221,0.0456,0.6677
+Manchester,Abu Dhabi International,United Arab Emirates,1253,0.7973,10.5251,0.0319,0.8463
+Luton,Belfast International,United Kingdom,2289,0.7977,11.5382,0.0481,0.7409
+Leeds Bradford,Tenerife (Surreina Sofia),Spain(Canary Islands),1318,0.7982,12.6745,0.0402,0.7356
+Heathrow,Riyadh,Saudi Arabia,4058,0.7984,12.5833,0.0444,0.7993
+Manchester,Rome (Ciampino),Italy,1291,0.7986,10.5492,0.0372,0.7184
+Stansted,Ireland West(Knock),Irish Republic,1005,0.799,10.5512,0.0368,0.7695
+Luton,Lublin (Port Lotniczy),Poland,1249,0.799,11.3675,0.044,0.7788
+Edinburgh,Kirkwall,United Kingdom,1235,0.7992,12.583,0.0607,0.7106
+Luton,Glasgow,United Kingdom,1955,0.7995,11.8476,0.0512,0.7068
+Heathrow,San Francisco,Usa,4286,0.7998,11.8133,0.045,0.802
+Heathrow,Bologna,Italy,1959,0.8004,10.0893,0.0327,0.7258
+Newcastle,Heathrow,United Kingdom,3756,0.8006,10.6832,0.0343,0.7315
+Stansted,Shannon,Irish Republic,1600,0.8006,11.3962,0.0506,0.7589
+Heathrow,Beijing,China,1446,0.8008,10.8333,0.0318,0.8648
+Belfast City,Southampton,United Kingdom,1668,0.801,11.458,0.0444,0.7733
+Gatwick,Belfast City (George Best),United Kingdom,2007,0.8012,10.4245,0.0399,0.6843
+Heathrow,Tokyo (Haneda),Japan,3408,0.8019,13.0543,0.0481,0.7039
+East Midlands,Tenerife (Surreina Sofia),Spain(Canary Islands),1877,0.8023,11.5402,0.0352,0.7602
+London City,Frankfurt Main,Germany,2921,0.8028,10.6323,0.0353,0.7059
+Heathrow,Taipei,Taiwan,1204,0.804,12.2666,0.0324,0.7764
+Heathrow,Faro,Portugal(Excluding Madeira),1016,0.8041,9.6565,0.0226,0.7772
+Leeds Bradford,Belfast City (George Best),United Kingdom,2223,0.8043,13.511,0.0621,0.7152
+Heathrow,Sao Paulo (Guarulhos),Brazil,1527,0.8048,13.2148,0.0367,0.7893
+Heathrow,Malaga,Spain,1589,0.8049,12.0245,0.0227,0.7674
+Edinburgh,Sumburgh,United Kingdom,1164,0.805,10.7259,0.0344,0.7268
+Heathrow,Larnaca,Cyprus,2325,0.8056,11.6361,0.0237,0.7717
+Heathrow,Budapest,Hungary,2632,0.8062,11.0232,0.0346,0.7554
+Heathrow,Luxembourg,Luxembourg,1239,0.8063,10.4165,0.0355,0.7636
+Heathrow,Prague,Czech Republic,3452,0.8065,10.5866,0.0313,0.7517
+Heathrow,Bangkok Suvarnabhumi,Thailand,1458,0.808,9.8759,0.0226,0.8094
+Stansted,Copenhagen,Denmark,2219,0.8085,10.7575,0.0455,0.7816
+Heathrow,New York (Jf Kennedy),Usa,15004,0.8085,12.5585,0.05,0.7927
+Luton,Katowice,Poland,1285,0.8086,13.3393,0.0576,0.7833
+Heathrow,Gibraltar,Gibraltar,1322,0.8086,15.3033,0.0446,0.8307
+Newcastle,Malaga,Spain,1333,0.8087,11.2596,0.033,0.786
+East Midlands,Alicante,Spain,2132,0.8096,11.3424,0.0497,0.7531
+Aberdeen,Manchester,United Kingdom,1465,0.8102,11.5672,0.0423,0.7719
+Manchester,Keflavik,Iceland,1298,0.8105,14.9561,0.0693,0.9104
+Glasgow,Islay,United Kingdom,1173,0.8107,12.416,0.0529,0.8119
+Stansted,Belfast International,United Kingdom,3778,0.811,10.7324,0.0479,0.8003
+Isle of Man,Liverpool (John Lennon),United Kingdom,2009,0.8113,12.8696,0.0478,0.8238
+Heathrow,Dusseldorf,Germany,5459,0.8124,9.7238,0.0293,0.7444
+Bristol,Faro,Portugal(Excluding Madeira),2326,0.813,11.0477,0.0426,0.7926
+Heathrow,Berlin Brandenburg,Germany,4851,0.813,9.7368,0.0305,0.7261
+Gatwick,Bergen,Norway,1317,0.8132,10.1875,0.0319,0.7432
+East Midlands,Malaga,Spain,1639,0.8133,10.1592,0.0348,0.7819
+Luton,Chisinau International,Republic Of Moldova,1463,0.8134,12.7116,0.067,0.7178
+Southampton,Alderney,United Kingdom,1336,0.8136,22.1093,0.1093,0.7911
+Stansted,Gdansk,Poland,1460,0.8137,9.4137,0.0329,0.7805
+London City,Edinburgh,United Kingdom,4128,0.8142,10.1407,0.0414,0.7134
+Belfast City,Gatwick,United Kingdom,2007,0.8146,9.9666,0.0404,0.7039
+Heathrow,Toulouse (Blagnac),France,1868,0.8148,10.4422,0.0353,0.7519
+Heathrow,Shanghai (Pu Dong),China,1395,0.8158,13.962,0.048,0.8333
+East Midlands,Dublin,Irish Republic,1034,0.8162,9.913,0.0474,0.7978
+Belfast International,Birmingham,United Kingdom,2468,0.8169,10.9157,0.0531,0.7547
+Heathrow,Lyon,France,1730,0.8173,12.6052,0.037,0.785
+Southampton,Belfast City (George Best),United Kingdom,1666,0.8181,10.8163,0.0432,0.8097
+Heathrow,Kuwait,Kuwait,1646,0.8183,12.551,0.0395,0.8107
+Birmingham,Dubai,United Arab Emirates,1461,0.8186,8.4476,0.024,0.8074
+Liverpool,Dublin,Irish Republic,4734,0.819,11.4884,0.0496,0.7797
+Heathrow,Bridgetown,Barbados,1419,0.8196,10.623,0.0388,0.7985
+Liverpool,Isle Of Man,United Kingdom,2014,0.8198,12.3103,0.0442,0.829
+Gatwick,Doha Hamad,Qatar,1272,0.82,9.7288,0.0275,0.7521
+Birmingham,Belfast International,United Kingdom,2472,0.82,11.3212,0.0538,0.7646
+Heathrow,Vienna,Austria,6074,0.8209,9.2176,0.0286,0.7866
+Belfast City,Glasgow,United Kingdom,1251,0.8209,12.534,0.0616,0.7556
+Belfast International,Stansted,United Kingdom,3779,0.8211,10.2805,0.0479,0.7965
+Heathrow,Johannesburg,Republic Of South Africa,2151,0.8215,17.2357,0.0497,0.7953
+Heathrow,Jersey,United Kingdom,2161,0.8218,9.9556,0.0342,0.766
+Heathrow,Aberdeen,United Kingdom,4696,0.8222,9.3754,0.0317,0.7362
+London City,Glasgow,United Kingdom,2650,0.8223,9.7857,0.0408,0.7398
+Heathrow,Glasgow,United Kingdom,7072,0.8225,8.6582,0.0276,0.7436
+Glasgow,Barra,United Kingdom,1179,0.8227,11.9491,0.0602,0.8381
+London City,Dublin,Irish Republic,3380,0.8231,9.0793,0.0275,0.7172
+Heathrow,Amman,Jordan,1397,0.8246,9.5068,0.0222,0.7752
+Heathrow,Inverness,United Kingdom,1302,0.8249,9.9324,0.02,0.7881
+Gatwick,Copenhagen,Denmark,3457,0.825,8.4238,0.0269,0.7105
+Glasgow,Heathrow,United Kingdom,7082,0.8252,8.6923,0.0294,0.7421
+London City,Guernsey,United Kingdom,1145,0.8262,11.2183,0.0463,0.8224
+Birmingham,Aberdeen,United Kingdom,1585,0.8271,9.8334,0.0379,0.8103
+Gatwick,Madrid,Spain,3772,0.8277,9.0607,0.0265,0.7368
+Gatwick,Aberdeen,United Kingdom,1450,0.8283,11.509,0.0462,0.714
+Heathrow,Goteborg (Landvetter),Sweden,1387,0.8284,8.8659,0.0274,0.8083
+Heathrow,Kuala Lumpur (Sepang),Malaysia,1989,0.8286,13.8004,0.0327,0.8255
+London City,Milan (Linate),Italy,4394,0.8291,8.6218,0.0246,0.7518
+Heathrow,Malta,Malta,1118,0.8292,9.0358,0.0394,0.7367
+Heathrow,Abu Dhabi International,United Arab Emirates,3217,0.83,10.7162,0.0342,0.7756
+Gatwick,Jersey,United Kingdom,4023,0.831,10.0634,0.0425,0.7173
+Liverpool,Tenerife (Surreina Sofia),Spain(Canary Islands),1870,0.831,10.8663,0.0476,0.8057
+Edinburgh,London City,United Kingdom,4126,0.8311,9.2121,0.0393,0.7356
+Heathrow,Hanover,Germany,1470,0.8313,9.4279,0.0265,0.7886
+Heathrow,Newcastle,United Kingdom,3758,0.8324,8.7797,0.0285,0.7815
+Aberdeen,Sumburgh,United Kingdom,1877,0.8327,11.9174,0.0479,0.8538
+London City,Rotterdam,Netherlands,1826,0.833,9.3866,0.0361,0.7835
+Luton,Gdansk,Poland,1411,0.8335,9.9702,0.0432,0.8502
+Luton,Ireland West(Knock),Irish Republic,1042,0.8349,9.3484,0.0384,0.8125
+Aberdeen,Heathrow,United Kingdom,4695,0.8351,8.7538,0.0311,0.7367
+Gatwick,Bilbao,Spain,2184,0.8356,8.5952,0.0302,0.732
+Heathrow,Bahrain,Bahrain,1893,0.8373,10.5901,0.0317,0.7838
+Gatwick,Paris (Orly),France,1552,0.8376,7.7661,0.0251,0.7137
+Jersey,Gatwick,United Kingdom,4021,0.8383,9.5782,0.0403,0.7354
+Heathrow,Belfast City (George Best),United Kingdom,4520,0.8394,8.3646,0.025,0.7627
+Belfast City,Heathrow,United Kingdom,4518,0.84,8.2873,0.0268,0.7593
+Newcastle,Belfast International,United Kingdom,1768,0.8405,10.5605,0.0475,0.8164
+Edinburgh,Doha Hamad,Qatar,1456,0.8407,8.6593,0.0254,0.8017
+Luton,Cluj Napoca,Romania,1262,0.8407,11.294,0.0555,0.799
+London City,Belfast City (George Best),United Kingdom,1511,0.8418,8.9332,0.0384,0.7717
+Heathrow,Boston,Usa,5376,0.8419,11.5439,0.037,0.8424
+Belfast International,Tenerife (Surreina Sofia),Spain(Canary Islands),1172,0.8422,8.5247,0.023,0.8136
+Luton,Vilnius,Lithuania,1201,0.8426,8.7719,0.0366,0.8484
+Heathrow,Lagos,Nigeria,1452,0.8437,8.3864,0.0213,0.8361
+Gatwick,Stockholm (Arlanda),Sweden,1889,0.8444,8.3028,0.0228,0.8485
+Gatwick,Shanghai (Pu Dong),China,2000,0.845,8.406,0.0235,0.8162
+Glasgow,London City,United Kingdom,2653,0.8458,8.5303,0.0377,0.774
+Heathrow,Bale Mulhouse,Switzerland,2473,0.8463,7.8508,0.0206,0.7901
+Heathrow,Keflavik,Iceland,2149,0.8474,8.5938,0.0242,0.8289
+Liverpool,Alicante,Spain,2354,0.8492,9.8602,0.0319,0.8302
+Stansted,Dubai,United Arab Emirates,1460,0.8493,7.3075,0.0151,0.8381
+Stansted,Glasgow,United Kingdom,1510,0.851,8.0238,0.0318,0.8403
+Aberdeen,Gatwick,United Kingdom,1448,0.8536,10.6595,0.0401,0.7691
+Belfast International,Newcastle,United Kingdom,1770,0.8542,9.9102,0.048,0.8304
+Liverpool,Malaga,Spain,2045,0.8548,8.4518,0.0289,0.8379
+Aberdeen,Birmingham,United Kingdom,1578,0.8549,8.4176,0.0374,0.8688
+Glasgow,Tiree,United Kingdom,1207,0.855,10.657,0.0638,0.8624
+Heathrow,Stockholm (Arlanda),Sweden,5741,0.8563,7.536,0.0207,0.8035
+Heathrow,Oslo (Gardermoen),Norway,5216,0.8576,7.6095,0.023,0.8371
+East Midlands,Faro,Portugal(Excluding Madeira),1311,0.8589,7.6712,0.0229,0.8558
+Heathrow,Copenhagen,Denmark,7164,0.8611,7.214,0.0225,0.7957
+Belfast City,London City,United Kingdom,1508,0.8614,7.9615,0.0385,0.8082
+Belfast International,Faro,Portugal(Excluding Madeira),1569,0.863,8.0312,0.028,0.8588
+Luton,Iasi,Romania,1454,0.8631,10.3054,0.042,0.8279
+Liverpool,Belfast International,United Kingdom,2631,0.8635,8.9114,0.0346,0.8322
+Glasgow,Stansted,United Kingdom,1506,0.8665,7.6328,0.0292,0.855
+Belfast International,Liverpool (John Lennon),United Kingdom,2632,0.867,8.7755,0.035,0.8345
+Aberdeen,Kirkwall,United Kingdom,1633,0.8696,8.9345,0.0404,0.8491
+Glasgow,Belfast International,United Kingdom,2355,0.8705,7.8854,0.0365,0.853
+Heathrow,Cork,Irish Republic,2889,0.8737,7.1104,0.0208,0.873
+Belfast International,Glasgow,United Kingdom,2352,0.8763,7.6879,0.0366,0.8672
+Heathrow,Cape Town,Republic Of South Africa,1556,0.8766,12.7192,0.0334,0.843
+Glasgow,Stornoway,United Kingdom,1879,0.8797,8.074,0.025,0.8951
+Liverpool,Faro,Portugal(Excluding Madeira),1478,0.8884,7.5244,0.0304,0.8863
+Newcastle,Southampton,United Kingdom,1292,0.8893,6.9141,0.031,0.8846
+Aberdeen,Norwich,United Kingdom,1055,0.8919,8.7024,0.0436,0.9128
+Southampton,Newcastle,United Kingdom,1292,0.8971,7.7012,0.0317,0.8937
+Glasgow,Birmingham,United Kingdom,1221,0.9009,5.4234,0.0197,0.8581
+Aberdeen,Bergen,Norway,1237,0.9038,5.671,0.0243,0.9165
+Birmingham,Glasgow,United Kingdom,1221,0.9075,5.2113,0.0213,0.8647
+Aberdeen,Stavanger,Norway,1892,0.9498,2.8066,0.0095,0.9392

@@ -1,0 +1,564 @@
+{
+ "nat_2019": {
+  "flights": 1998927,
+  "ontime": 0.75625,
+  "delay": 14.00865,
+  "cancel": 0.00868,
+  "late60": 0.05221
+ },
+ "nat_2025": {
+  "flights": 1909792,
+  "ontime": 0.73434,
+  "delay": 15.11513,
+  "cancel": 0.0104,
+  "late60": 0.05843
+ },
+ "season": {
+  "2019|Rest of year": {
+   "ontime": 0.79315,
+   "delay": 11.88986,
+   "flights": 1256779
+  },
+  "2019|Summer (Jun-Sep)": {
+   "ontime": 0.69376,
+   "delay": 17.59668,
+   "flights": 742148
+  },
+  "2025|Rest of year": {
+   "ontime": 0.77868,
+   "delay": 12.75484,
+   "flights": 1192899
+  },
+  "2025|Summer (Jun-Sep)": {
+   "ontime": 0.66056,
+   "delay": 19.04263,
+   "flights": 716893
+  }
+ },
+ "best_month_2025": {
+  "month": 3,
+  "ontime": 0.83562
+ },
+ "worst_month_2025": {
+  "month": 7,
+  "ontime": 0.62364
+ },
+ "months_better_than_2019": [
+  2,
+  3,
+  4,
+  6
+ ],
+ "airports_big_n": 17,
+ "worst_big_airport": {
+  "airport": "Manchester",
+  "flights_2025": 194144.0,
+  "ontime_2025": 0.65115,
+  "ontime_2019": 0.74798,
+  "avg_delay_2025": 19.80235,
+  "avg_delay_2019": 14.55771,
+  "change_pts": -9.68345,
+  "summer_ontime_2025": 0.57797,
+  "late60_2025": 0.08047,
+  "late60_2019": 0.05251
+ },
+ "second_worst_big_airport": {
+  "airport": "Birmingham",
+  "ontime_2025": 0.68629
+ },
+ "best_big_airport": {
+  "airport": "Aberdeen",
+  "flights_2025": 27263.0,
+  "ontime_2025": 0.83058,
+  "avg_delay_2025": 10.79632
+ },
+ "airports_worse_than_2019": 18,
+ "airports_both": 25,
+ "biggest_airport_fall": {
+  "airport": "Bournemouth",
+  "change_pts": -12.34345
+ },
+ "mcr_lpl_km": 37.88161,
+ "liverpool": {
+  "ontime_2025": 0.81501,
+  "avg_delay_2025": 11.06027,
+  "flights_2025": 38397.0,
+  "summer_ontime_2025": 0.78062
+ },
+ "airlines_n": 28,
+ "jet2": {
+  "flights_2019": 83069.0,
+  "flights_2025": 122895.0,
+  "ontime_2019": 0.81998,
+  "ontime_2025": 0.67537,
+  "avg_delay_2019": 10.1785,
+  "avg_delay_2025": 18.33717,
+  "cancel_2019": 0.00088,
+  "cancel_2025": 0.00182,
+  "late60_2019": 0.0315,
+  "late60_2025": 0.07015,
+  "change_pts": -14.46077
+ },
+ "tui": {
+  "flights_2019": 57402.0,
+  "flights_2025": 61606.0,
+  "ontime_2019": 0.65925,
+  "ontime_2025": 0.59327,
+  "avg_delay_2019": 21.7145,
+  "avg_delay_2025": 23.36345,
+  "cancel_2019": 0.00282,
+  "cancel_2025": 0.00143,
+  "late60_2019": 0.08031,
+  "late60_2025": 0.08511,
+  "change_pts": -6.59752
+ },
+ "best_airline": {
+  "brand": "SAS",
+  "ontime_2025": 0.85612,
+  "flights_2025": 14853.0
+ },
+ "biggest_fall": {
+  "brand": "Jet2",
+  "ontime_2019": 0.81998,
+  "ontime_2025": 0.67537,
+  "change_pts": -14.46077,
+  "flights_2019": 83069.0,
+  "flights_2025": 122895.0
+ },
+ "mcr_gap": {
+  "n": 9,
+  "n_worse": 9,
+  "mean_gap": -7.37796,
+  "share_of_mcr": 0.78667
+ },
+ "mcr_expected": {
+  "expected": 0.72706,
+  "actual": 0.65125,
+  "share_covered": 0.99119
+ },
+ "jet2_mcr": {
+  "flights": 23298,
+  "ontime": 0.5179,
+  "delay": 26.9151,
+  "summer_ontime": 0.40477,
+  "summer_flights": 11451,
+  "summer_late": 6816,
+  "summer_late60": 1770,
+  "summer_days": 122
+ },
+ "jet2_lpl": {
+  "flights": 4854,
+  "ontime": 0.80923,
+  "summer_ontime": 0.77323
+ },
+ "jet2_else": {
+  "flights": 99597,
+  "ontime": 0.71221,
+  "summer_ontime": 0.64185
+ },
+ "jet2_mcr_2019": {
+  "flights": 17419,
+  "ontime": 0.76681
+ },
+ "routes_n": 569,
+ "worst_route": {
+  "airport": "Manchester",
+  "dest": "Rhodes",
+  "country": "Greece",
+  "flights": 1478,
+  "ontime": 0.39378,
+  "avg_delay": 34.36198,
+  "late60": 0.16982,
+  "summer_ontime": 0.33198
+ },
+ "best_route": {
+  "airport": "Aberdeen",
+  "dest": "Stavanger",
+  "country": "Norway",
+  "flights": 1892,
+  "ontime": 0.94979,
+  "avg_delay": 2.80655,
+  "late60": 0.00951,
+  "summer_ontime": 0.93919
+ },
+ "worst15_mcr": 9,
+ "worst15_countries": {
+  "Greece": 6,
+  "Turkey": 2,
+  "Italy": 2,
+  "Cyprus": 1,
+  "Portugal(Excluding Madeira)": 1,
+  "Spain": 1,
+  "Israel": 1,
+  "France": 1
+ },
+ "chooser_rows": 2607,
+ "chooser_dests": 421,
+ "palma": [
+  {
+   "airport": "Leeds Bradford",
+   "brand": "TUI",
+   "flights": 156,
+   "ontime": 0.4038
+  },
+  {
+   "airport": "Manchester",
+   "brand": "TUI",
+   "flights": 622,
+   "ontime": 0.4228
+  },
+  {
+   "airport": "Luton",
+   "brand": "TUI",
+   "flights": 154,
+   "ontime": 0.4481
+  },
+  {
+   "airport": "Edinburgh",
+   "brand": "British Airways",
+   "flights": 228,
+   "ontime": 0.4518
+  },
+  {
+   "airport": "Birmingham",
+   "brand": "TUI",
+   "flights": 477,
+   "ontime": 0.457
+  },
+  {
+   "airport": "Manchester",
+   "brand": "Jet2",
+   "flights": 1204,
+   "ontime": 0.4817
+  },
+  {
+   "airport": "Manchester",
+   "brand": "Ryanair",
+   "flights": 1349,
+   "ontime": 0.4841
+  },
+  {
+   "airport": "Glasgow",
+   "brand": "easyJet",
+   "flights": 322,
+   "ontime": 0.5062
+  },
+  {
+   "airport": "Bournemouth",
+   "brand": "Ryanair",
+   "flights": 553,
+   "ontime": 0.5118
+  },
+  {
+   "airport": "Luton",
+   "brand": "Jet2",
+   "flights": 344,
+   "ontime": 0.5262
+  },
+  {
+   "airport": "Gatwick",
+   "brand": "TUI",
+   "flights": 585,
+   "ontime": 0.5282
+  },
+  {
+   "airport": "Leeds Bradford",
+   "brand": "easyJet",
+   "flights": 193,
+   "ontime": 0.5389
+  },
+  {
+   "airport": "Southampton",
+   "brand": "easyJet",
+   "flights": 116,
+   "ontime": 0.5517
+  },
+  {
+   "airport": "Edinburgh",
+   "brand": "Ryanair",
+   "flights": 486,
+   "ontime": 0.5556
+  },
+  {
+   "airport": "Belfast International",
+   "brand": "TUI",
+   "flights": 118,
+   "ontime": 0.5678
+  },
+  {
+   "airport": "Stansted",
+   "brand": "TUI",
+   "flights": 200,
+   "ontime": 0.57
+  },
+  {
+   "airport": "Birmingham",
+   "brand": "Jet2",
+   "flights": 846,
+   "ontime": 0.5745
+  },
+  {
+   "airport": "Liverpool",
+   "brand": "Ryanair",
+   "flights": 422,
+   "ontime": 0.5758
+  },
+  {
+   "airport": "Gatwick",
+   "brand": "easyJet",
+   "flights": 2971,
+   "ontime": 0.5769
+  },
+  {
+   "airport": "Birmingham",
+   "brand": "Ryanair",
+   "flights": 915,
+   "ontime": 0.5814
+  },
+  {
+   "airport": "Newcastle",
+   "brand": "TUI",
+   "flights": 342,
+   "ontime": 0.5819
+  },
+  {
+   "airport": "Newcastle",
+   "brand": "easyJet",
+   "flights": 303,
+   "ontime": 0.5842
+  },
+  {
+   "airport": "Bristol",
+   "brand": "Ryanair",
+   "flights": 654,
+   "ontime": 0.5887
+  },
+  {
+   "airport": "Belfast International",
+   "brand": "easyJet",
+   "flights": 790,
+   "ontime": 0.5937
+  },
+  {
+   "airport": "Gatwick",
+   "brand": "British Airways",
+   "flights": 818,
+   "ontime": 0.6088
+  },
+  {
+   "airport": "Glasgow",
+   "brand": "TUI",
+   "flights": 229,
+   "ontime": 0.6114
+  },
+  {
+   "airport": "Luton",
+   "brand": "Ryanair",
+   "flights": 180,
+   "ontime": 0.6167
+  },
+  {
+   "airport": "Birmingham",
+   "brand": "easyJet",
+   "flights": 442,
+   "ontime": 0.6222
+  },
+  {
+   "airport": "Aberdeen",
+   "brand": "TUI",
+   "flights": 136,
+   "ontime": 0.625
+  },
+  {
+   "airport": "Bristol",
+   "brand": "Jet2",
+   "flights": 618,
+   "ontime": 0.6311
+  },
+  {
+   "airport": "Stansted",
+   "brand": "Ryanair",
+   "flights": 1731,
+   "ontime": 0.6355
+  },
+  {
+   "airport": "Newcastle",
+   "brand": "Ryanair",
+   "flights": 343,
+   "ontime": 0.6443
+  },
+  {
+   "airport": "Bristol",
+   "brand": "TUI",
+   "flights": 322,
+   "ontime": 0.646
+  },
+  {
+   "airport": "East Midlands",
+   "brand": "Ryanair",
+   "flights": 746,
+   "ontime": 0.6515
+  },
+  {
+   "airport": "Bournemouth",
+   "brand": "TUI",
+   "flights": 266,
+   "ontime": 0.6541
+  },
+  {
+   "airport": "Luton",
+   "brand": "Wizz Air",
+   "flights": 280,
+   "ontime": 0.6643
+  },
+  {
+   "airport": "London City",
+   "brand": "British Airways",
+   "flights": 633,
+   "ontime": 0.6746
+  },
+  {
+   "airport": "Leeds Bradford",
+   "brand": "Jet2",
+   "flights": 1097,
+   "ontime": 0.6755
+  },
+  {
+   "airport": "Bristol",
+   "brand": "easyJet",
+   "flights": 1375,
+   "ontime": 0.6822
+  },
+  {
+   "airport": "Heathrow",
+   "brand": "British Airways",
+   "flights": 1101,
+   "ontime": 0.6839
+  },
+  {
+   "airport": "Manchester",
+   "brand": "easyJet",
+   "flights": 959,
+   "ontime": 0.684
+  },
+  {
+   "airport": "Edinburgh",
+   "brand": "Jet2",
+   "flights": 505,
+   "ontime": 0.699
+  },
+  {
+   "airport": "Belfast International",
+   "brand": "Jet2",
+   "flights": 342,
+   "ontime": 0.7018
+  },
+  {
+   "airport": "Newcastle",
+   "brand": "Jet2",
+   "flights": 650,
+   "ontime": 0.7062
+  },
+  {
+   "airport": "Cardiff",
+   "brand": "TUI",
+   "flights": 259,
+   "ontime": 0.7104
+  },
+  {
+   "airport": "Stansted",
+   "brand": "Jet2",
+   "flights": 934,
+   "ontime": 0.7173
+  },
+  {
+   "airport": "Edinburgh",
+   "brand": "easyJet",
+   "flights": 184,
+   "ontime": 0.7174
+  },
+  {
+   "airport": "Leeds Bradford",
+   "brand": "Ryanair",
+   "flights": 651,
+   "ontime": 0.725
+  },
+  {
+   "airport": "East Midlands",
+   "brand": "TUI",
+   "flights": 369,
+   "ontime": 0.7317
+  },
+  {
+   "airport": "Exeter",
+   "brand": "TUI",
+   "flights": 216,
+   "ontime": 0.7407
+  },
+  {
+   "airport": "Luton",
+   "brand": "easyJet",
+   "flights": 1704,
+   "ontime": 0.7412
+  },
+  {
+   "airport": "Bournemouth",
+   "brand": "Jet2",
+   "flights": 232,
+   "ontime": 0.7457
+  },
+  {
+   "airport": "Southend",
+   "brand": "easyJet",
+   "flights": 552,
+   "ontime": 0.7554
+  },
+  {
+   "airport": "Glasgow",
+   "brand": "Jet2",
+   "flights": 598,
+   "ontime": 0.7625
+  },
+  {
+   "airport": "Liverpool",
+   "brand": "Jet2",
+   "flights": 506,
+   "ontime": 0.7885
+  },
+  {
+   "airport": "East Midlands",
+   "brand": "Jet2",
+   "flights": 706,
+   "ontime": 0.796
+  },
+  {
+   "airport": "Liverpool",
+   "brand": "easyJet",
+   "flights": 839,
+   "ontime": 0.801
+  },
+  {
+   "airport": "Belfast International",
+   "brand": "Ryanair",
+   "flights": 120,
+   "ontime": 0.85
+  },
+  {
+   "airport": "Exeter",
+   "brand": "Ryanair",
+   "flights": 120,
+   "ontime": 0.8917
+  },
+  {
+   "airport": "Teesside",
+   "brand": "Ryanair",
+   "flights": 120,
+   "ontime": 0.9083
+  }
+ ],
+ "rows_raw": 87997,
+ "files": 24,
+ "airports_2019": 26,
+ "airports_2025": 25,
+ "fact_rows": 68693
+}
